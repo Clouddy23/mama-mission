@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFDF7">
+  <meta name="description" content="Une transmission hautement confidentielle de la Direction générale de la M.A.M.A.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta property="og:title" content="M.A.M.A — Communication ultra confidentielle">
+  <meta property="og:description" content="Une mission secrète t'attend. Ceci n'est pas un exercice.">
+  <meta property="og:type" content="website">
+  <title>M.A.M.A — Mission ultra confidentielle</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar" id="topbar">
+      <a class="wordmark" id="home-link" href="./" aria-label="M.A.M.A — Retour à l'accueil">M.A.M.A<span class="wordmark-dot">.</span></a>
+      <div class="topbar-meta"><span class="topbar-status"><span class="status-pulse"></span> TRANSMISSION SÉCURISÉE</span><span id="step-indicator" class="step-indicator"></span></div>
+    </header>
+    <div class="progress-track" id="global-progress" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+    <main id="app" class="app" tabindex="-1" aria-live="polite"></main>
+    <footer class="site-footer"><span>DIRECTION GÉNÉRALE DE LA M.A.M.A</span><span>DOCUMENT HAUTEMENT NON OFFICIEL ©</span></footer>
+  </div>
+  <div class="modal" id="photo-modal" hidden role="dialog" aria-modal="true" aria-label="Photo d'archive agrandie">
+    <button class="modal-close" type="button" id="modal-close" aria-label="Fermer la photo">✕</button>
+    <img id="modal-image" src="" alt="">
+  </div>
+</body>
+</html>
